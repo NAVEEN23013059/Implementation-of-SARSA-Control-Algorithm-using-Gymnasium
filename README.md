@@ -306,6 +306,10 @@ print(
 )
 
 
+print("Name: NAVEEN")
+print("Register number: 212223240106")
+
+
 # -------------------------------------------------
 # Plot Learning Curve
 # -------------------------------------------------
@@ -330,10 +334,13 @@ env.close()
 ```
 
 ## Output
-<img width="398" height="525" alt="image" src="https://github.com/user-attachments/assets/e99fdfb2-8115-472f-8725-7b3d4f39b24c" />
 
+<img width="356" height="662" alt="image" src="https://github.com/user-attachments/assets/f945758f-3f1f-4e13-bb4e-e3050b30ce09" />
 
-<img width="1027" height="582" alt="image" src="https://github.com/user-attachments/assets/5e8831a9-aac2-41bc-90ff-8db789f11fb2" />
+<img width="457" height="75" alt="image" src="https://github.com/user-attachments/assets/9cfd6512-391c-4489-a070-e86bf96b3070" />
+
+<img width="917" height="587" alt="image" src="https://github.com/user-attachments/assets/863ddd50-6fc4-4e41-b23e-8ac342d664d5" />
+
 
 ## Result
 
